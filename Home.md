@@ -1,6 +1,6 @@
 ##  Downloading
 
-I recommend that you download the latest stable tagged version from the releases section here: <https://github.com/wpmark/wp-frontend-profile/releases>
+I recommend that you download the latest stable tagged version from the releases section here: <https://github.com/glowlogix/wp-frontend-profile/releases>
 
 ## Getting Started
 
