@@ -1,5 +1,3 @@
-## Frequently Asked Questions
-
 ### How do I add my own tab to the profile output?
 
 Tabs can be added using the `wpfep_tabs` filter provided. Below is an example of how to add a tab after the default Profile and Password tabs.
