@@ -58,3 +58,29 @@ function wpmark_add_profile_field( $fields ) {
 add_filter( 'wpfep_fields_profile', 'wpmark_add_profile_field', 20 );
 ?>
 ```
+
+## Add Taxonomies
+It allows you to replace options lists with a taxonomy, so instead of doing
+
+```
+$fields[] = array(`
+  `type => 'select',`
+  `options => array(...),`
+  `...,`
+`);
+```
+
+You do this:
+
+```
+$fields[] = array(`
+  `type => 'select',`
+  `taxonomy => 'tags',`
+  `...,`
+`);
+```
+1. It allows you to create a set of radio buttons using type => 'radio'
+1. It allows you to create a set of checkboxes using type => 'checkbox'. The user can select more than one checkbox.
+1. It allows you to create a <select multiple> element using type => 'select multiple'.
+
+_You need to set up the taxonomy/terms separately._
