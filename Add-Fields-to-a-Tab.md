@@ -59,7 +59,7 @@ add_filter( 'wpfep_fields_profile', 'wpmark_add_profile_field', 20 );
 ?>
 ```
 
-## Add Taxonomies
+## Add Taxonomy/Term in Fields
 It allows you to replace options lists with a taxonomy, so instead of doing
 
 ```
